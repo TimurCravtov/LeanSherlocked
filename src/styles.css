@@ -394,7 +394,7 @@ kbd {
   box-shadow: inset 0 0 50px rgba(0,0,0,0.6), 0 20px 50px rgba(0,0,0,0.6);
 }
 .board .evidence-card { z-index: 1; }
-.strings { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+.strings { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
 .strings polyline { fill: none; stroke: #b3201f; stroke-width: 0.35; opacity: 0.85; vector-effect: non-scaling-stroke; stroke-width: 2; }
 .closed-actions { display: flex; gap: 12px; justify-content: center; margin-top: 34px; }
 

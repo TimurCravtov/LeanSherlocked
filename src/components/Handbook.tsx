@@ -1,4 +1,4 @@
-import { LeanCode } from './lean'
+import { LeanCode, Rich } from './lean'
 
 const ENTRIES: { title: string; code: string; note: string }[] = [
   { title: 'Definitions', code: 'def answer : Nat := 42\ndef name : String := "Graves"', note: 'Give a name to a value. The type goes after the colon.' },
@@ -44,7 +44,7 @@ export function Handbook({ onClose }: { onClose: () => void }) {
               <pre className="code-sample small">
                 <LeanCode code={e.code} />
               </pre>
-              <p>{e.note}</p>
+              <p><Rich text={e.note} /></p>
             </div>
           ))}
         </div>
